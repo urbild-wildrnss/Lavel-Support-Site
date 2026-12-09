@@ -223,3 +223,28 @@ footer ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0
   .tool .mono { width: 2rem; height: 2rem; font-size: .8rem; }
   .tool span.cat { display: none; }
 }
+
+/* Service pages and booking (added) */
+.price-note { margin: 1.25rem 0 0; color: #AFC0E0; font-size: .98rem; }
+.svc-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 3rem; align-items: start; }
+.svc-grid h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 1.5rem; }
+.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.checks li { padding-left: 2rem; position: relative; }
+.checks li::before { content: ""; position: absolute; left: 0; top: .35em; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: var(--grad-deep); }
+.svc-grid .panel { min-height: 0; }
+.svc-grid .panel ul { grid-template-columns: 1fr; }
+.stats.three { grid-template-columns: repeat(3, 1fr); }
+.proof-note { margin: 0 0 2rem; max-width: 62ch; }
+.quote.solo { max-width: 860px; }
+.faq details { border-bottom: 1px solid var(--rule); padding: 1.1rem 0; }
+.faq summary { cursor: pointer; font-weight: 700; font-size: 1.1rem; }
+.faq details p { margin: .6rem 0 0; color: var(--graphite); max-width: 70ch; }
+.related { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; list-style: none; margin: 0; padding: 0; }
+.related a { display: block; padding: 1.25rem 1.4rem; border: 1px solid var(--rule); border-radius: 14px; text-decoration: none; font-weight: 700; background: var(--white); }
+.related a span { display: block; font-weight: 400; color: var(--graphite); font-size: .92rem; margin-top: .25rem; }
+.related a:hover { border-color: var(--purple); }
+.svc-links { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+.svc-links strong { margin-right: .4rem; }
+.svc-links a { padding: .45rem 1rem; border-radius: 999px; border: 1.5px solid var(--rule); text-decoration: none; font-weight: 700; font-size: .92rem; }
+.svc-links a:hover { border-color: var(--purple); }
+@media (max-width: 900px) { .svc-grid { grid-template-columns: 1fr; gap: 2rem; } .stats.three { grid-template-columns: 1fr; } }
